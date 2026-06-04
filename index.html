@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ho Anao Irery ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVIGATION */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.2);
+    z-index:1000;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+    font-family:'Great Vibes',cursive;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 5px white;
+    }
+    to{
+        text-shadow:0 0 20px white;
+    }
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:15px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:12px 22px;
+    border-radius:50px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.2);
+    transition:all .4s ease;
+}
+
+.nav-links a:hover{
+    transform:translateY(-5px) scale(1.08);
+    background:white;
+    color:#e84393;
+    box-shadow:0 10px 25px rgba(255,255,255,.4);
+}
+.download-btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:white;
+    color:#e84393;
+    text-decoration:none;
+    font-size:1.7rem;
+    margin-top:15px;
+    transition:.5s;
+}
+
+.download-btn:hover{
+    transform:translateY(-8px) rotate(360deg);
+    box-shadow:0 10px 30px rgba(255,255,255,.5);
+}
+
+.download-btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:white;
+    color:#e84393;
+    text-decoration:none;
+    font-size:1.7rem;
+    margin-top:15px;
+    transition:.5s;
+}
+
+.download-btn:hover{
+    transform:translateY(-8px) rotate(360deg);
+    box-shadow:0 10px 30px rgba(255,255,255,.5);
+}
+
+
+/* HERO */
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px 20px;
+}
+
+.hero{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:40px;
+    max-width:900px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:white;
+    color:#e84393;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTION */
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+.story{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.story img{
+    width:100%;
+    border-radius:20px;
+}
+
+.story-text{
+    background:rgba(255,255,255,.15);
+    padding:30px;
+    border-radius:20px;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+/* POEM */
+
+.poem{
+    background:rgba(255,255,255,.15);
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+}
+
+.poem p{
+    line-height:2;
+}
+
+/* VIDEO */
+
+.video-container{
+    display:flex;
+    justify-content:center;
+}
+
+.video-container iframe{
+    width:100%;
+    max-width:900px;
+    height:500px;
+    border:none;
+    border-radius:20px;
+}
+
+/* BOOK */
+
+.books{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.book{
+    background:rgba(255,255,255,.15);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.book a{
+    display:inline-block;
+    margin-top:10px;
+    background:white;
+    color:#e84393;
+    padding:10px 20px;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+/* CONTACT */
+
+footer{
+    background:rgba(0,0,0,.2);
+    text-align:center;
+    padding:40px;
+}
+
+/* HEARTS */
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(100vh);
+    }
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.story{
+    grid-template-columns:1fr;
+}
+
+.navbar{
+    flex-direction:column;
+}
+
+.nav-links{
+    margin-top:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.video-container iframe{
+    height:250px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<nav class="navbar">
+
+<div class="logo">
+❤️ Ho Anao Irery
+</div>
+
+<ul class="nav-links">
+
+<li><a href="art.html">🌹 Tononkalo</a></li>
+
+<li><a href="https://newsmada.com/2025/02/15/fifankatiavanolon-droa-nanaraka-ny-lamina-voajanahary-ny-malagasy/">📖 Boky</a></li>
+
+<li><a href="#video">🎬 Vidéo</a></li>
+
+<li><a href="#vazo">🎵 Vazo</a></li>
+
+</ul>
+
+</nav>
+
+<header>
+
+<div class="hero">
+
+<h1>Ho Anao Irery ❤️</h1>
+
+<p>
+Tongasoa eto amin'ny tranonkalan'ny fitiavana.
+Toerana iray natokana ho an'ny fo tia,
+ho an'ny fahatsiarovana mamy ary ho an'ny olona manokana eo amin'ny fiainanao.
+</p>
+
+<a href="#tononkalo" class="btn">Vakio ny Tononkalo</a>
+
+</div>
+
+</header>
+
+<section>
+
+<div class="container">
+
+<h2 class="title">Fitiavana Marina</h2>
+
+<div class="story">
+
+<!--  <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80"-->
+<img src="image/mourA.jpg" alt="Zo">
+<div class="story-text">
+
+<h3>Ny Tontolontsika</h3>
+
+<p>
+Ny fitiavana dia tsy ny fitadiavana olona lavorary,
+fa ny fitiavana olona iray amin'ny maha izy azy.
+</p>
+
+<br>
+
+<p>
+Ny tsiky iray, ny teny iray,
+ary ny fotoana niarahana dia afaka manova tontolo iray manontolo.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tononkalo">
+
+<div class="container">
+
+<div class="poem">
+
+<h2>Poème d'Amour</h2>
+
+<p>
+
+Dans le silence de la nuit,<br>
+Je pense à toi, à ton sourire infini.<br><br>
+
+Ton regard éclaire mes jours,<br>
+Comme une étoile guidant toujours.<br><br>
+
+Quand ton cœur bat près du mien,<br>
+Le monde devient plus serein.<br><br>
+
+Peu importe le temps qui passe,<br>
+Mon amour pour toi garde sa place.<br><br>
+
+Tu es le rêve que je veux vivre,<br>
+La plus belle page de mon livre.<br><br>
+
+Et tant que brillera le ciel,<br>
+Je t'aimerai d'un amour éternel.
+<br><br>Ratsinjoniaina Zo.H
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="boky">
+
+<div class="container">
+
+<h2 class="title">Boky PDF</h2>
+
+<div class="books">
+
+<div class="book">
+<h3>Boky 1</h3>
+<p>Boky romantique PDF</p>
+<a href="pdf/boky1.pdf" download class="download-btn">⬇️</a>
+</div>
+
+<div class="book">
+<h3>Boky 2</h3>
+<p>Boky romantique PDF</p>
+<a href="pdf/boky2.pdf" download class="download-btn">⬇️</a>
+</div>
+
+<div class="book">
+<h3>Boky 3</h3>
+<p>Boky romantique PDF</p>
+<a href="pdf/boky3.pdf" download class="download-btn">⬇️</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="video">
+
+<div class="container">
+
+<h2 class="title">Vidéo Romantique</h2>
+
+<div class="video-container">
+<!--  src="https://www.youtube.com/embed/450p7goxZqg"
+allowfullscreen--> 
+ <iframe  src="Jul - C_est dur d_aimer [Clip officiel 2026](720P_HD).mp4" >
+
+</iframe>
+
+</div>
+
+<br><br>
+
+<div class="poem">
+
+<h3>Vidéo Manokana</h3>
+
+<p>
+Azonao soloina amin'ny vidéo-nao manokana ity:
+</p>
+
+<pre>
+videos/video-ko.mp4
+</pre>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Contact</h2>
+
+<p>📧 Mail : ratsinjoniaina@gmail.com</p>
+
+<p>📞 Téléphone : 0386855894</p>
+
+<p>💬 WhatsApp : 0375619977</p>
+
+<br>
+
+❤️ Natao tamin'ny fitiavana ❤️
+
+</footer>
+
+<script>
+
+const hearts=document.getElementById("hearts");
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+hearts.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
